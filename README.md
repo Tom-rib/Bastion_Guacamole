@@ -393,7 +393,7 @@ nc -zv <IP_CIBLE> <PORT>
 sudo tail -f /var/lib/tomcat9/logs/catalina.out
 ```
 
-➡️ **[Guide de dépannage complet](./docs/troubleshooting.md)**
+➡️ **[Guide de dépannage complet](./Bastion/TROUBLESHOOTING.md)**
 
 ---
 
